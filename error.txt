@@ -1,0 +1,3 @@
+SyntaxError: Export named 'NoEventPriority' not found in module 'C:\Code_CLI\node_modules\react-reconciler\constants.js'.
+
+Bun v1.3.11 (Windows x64)

@@ -1,0 +1,409 @@
+  969  C:\Code_CLI\src\bootstrap\state.ts                            description: 'Cost of the Claude Code session',
+  169  C:\Code_CLI\src\bridge\bridgeEnabled.ts                       return `Your version of Claude Code (${MACRO.VERSION}) is too old for Remote Control.\nVersion ${config.minVersion} or h
+ 2255  C:\Code_CLI\src\bridge\bridgeMain.ts                          `\nClaude Remote Control is launching in spawn mode which lets you create new sessions in this project from Claude Code 
+  150  C:\Code_CLI\src\bridge\envLessBridgeConfig.ts                 return `Your version of Claude Code (${MACRO.VERSION}) is too old for Remote Control.\nVersion ${cfg.min_version} or hig
+  150  C:\Code_CLI\src\bridge\trustedDevice.ts                       { display_name: `Claude Code on ${hostname()} · ${process.platform}` },
+   50  C:\Code_CLI\src\cli\handlers\autoMode.ts                      'You are an expert reviewer of auto mode classifier rules for Claude Code.\n' +
+   52  C:\Code_CLI\src\cli\handlers\autoMode.ts                      'Claude Code has an "auto mode" that uses an AI classifier to decide whether ' +
+  360  C:\Code_CLI\src\cli\handlers\mcp.tsx                          cliOk('All project-scoped (.mcp.json) server approvals and rejections have been reset.\n' + 'You will be prompted for ap
+  241  C:\Code_CLI\src\cli\update.ts                                 chalk.green(`Claude Code is up to date (${MACRO.VERSION})`) + '\n',
+  311  C:\Code_CLI\src\cli\update.ts                                 chalk.green(`Claude Code is up to date (${MACRO.VERSION})`) + '\n',
+  200  C:\Code_CLI\src\commands\chrome\chrome.tsx                    t6 = <Text>Claude in Chrome works with the Chrome extension to let you control your browser directly from Claude Code. N
+   12  C:\Code_CLI\src\commands\cost\cost.ts                         'You are currently using your overages to power your Claude Code usage. We will automatically switch you back to your su
+   15  C:\Code_CLI\src\commands\cost\cost.ts                         'You are currently using your subscription to power your Claude Code usage'
+    6  C:\Code_CLI\src\commands\doctor\index.ts                      description: 'Diagnose and verify your Claude Code installation and settings',
+   10  C:\Code_CLI\src\commands\feedback\index.ts                    description: `Submit feedback about Claude Code`,
+  131  C:\Code_CLI\src\commands\ide\ide.tsx                          t5 = availableIDEs.length === 0 && <Text dimColor={true}>{isSupportedJetBrainsTerminal() ? "No available IDEs detected. 
+  153  C:\Code_CLI\src\commands\ide\ide.tsx                          t7 = availableIDEs.length !== 0 && availableIDEs.some(_temp2) && <Box marginTop={1}><Text color="warning">Note: Only one
+  439  C:\Code_CLI\src\commands\ide\ide.tsx                          onDone('No IDEs with Claude Code extension detected.');
+  155  C:\Code_CLI\src\commands\install-github-app\ApiKeyStep.tsx    t11 = existingApiKey && <Box marginBottom={1}><Text>{selectedOption === "existing" ? color("success", theme)("> ") : "  
+  236  C:\Code_CLI\src\commands\install-github-app\setupGitHubActions.ts  message: 'Claude Code Review workflow',
+   37  C:\Code_CLI\src\commands\mcp\addCommand.ts                    'Add an MCP server to Claude Code.\n\n' +
+   35  C:\Code_CLI\src\commands\mcp\xaaIdpCommand.ts                 .requiredOption('--client-id <id>', "Claude Code's client_id at the IdP")
+    9  C:\Code_CLI\src\commands\model\index.ts                       return `Set the AI model for Claude Code (currently ${renderModelName(getMainLoopModel())})`
+   13  C:\Code_CLI\src\commands\passes\index.ts                      return 'Share a free week of Claude Code with friends and earn extra usage'
+   15  C:\Code_CLI\src\commands\passes\index.ts                      return 'Share a free week of Claude Code with friends'
+  716  C:\Code_CLI\src\commands\plugin\DiscoverPlugins.tsx           t1 = <><Text dimColor={true}>Git is required to install marketplaces.</Text><Text dimColor={true}>Please install git and
+    6  C:\Code_CLI\src\commands\plugin\index.tsx                     description: 'Manage Claude Code plugins',
+  661  C:\Code_CLI\src\commands\plugin\ManageMarketplaces.tsx        Auto-update enabled. Claude Code will automatically update this
+    9  C:\Code_CLI\src\commands\remote-setup\index.ts                'Setup Claude Code on the web (requires connecting your GitHub account)',
+    6  C:\Code_CLI\src\commands\stats\index.ts                       description: 'Show your Claude Code usage statistics and activity',
+    7  C:\Code_CLI\src\commands\status\index.ts                      'Show Claude Code status including version, model, account, API connectivity, and tool statuses',
+    6  C:\Code_CLI\src\commands\stickers\index.ts                    description: 'Order Claude Code stickers',
+   75  C:\Code_CLI\src\commands\terminalSetup\terminalSetup.tsx      // keyboard protocol, which Claude Code already parses. No setup needed for
+    7  C:\Code_CLI\src\commands\thinkback\index.ts                   description: 'Your 2025 Claude Code Year in Review',
+  375  C:\Code_CLI\src\commands\thinkback\thinkback.tsx              t7 = <Dialog title="Think Back on 2025 with Claude Code" subtitle="Generate your 2025 Claude Code Think Back (takes a fe
+  384  C:\Code_CLI\src\commands\thinkback\thinkback.tsx              const EDIT_PROMPT = 'Use the Skill tool to invoke the "thinkback" skill with mode=edit to modify my existing Claude Code
+  385  C:\Code_CLI\src\commands\thinkback\thinkback.tsx              const FIX_PROMPT = 'Use the Skill tool to invoke the "thinkback" skill with mode=fix to fix validation or rendering erro
+  386  C:\Code_CLI\src\commands\thinkback\thinkback.tsx              const REGENERATE_PROMPT = 'Use the Skill tool to invoke the "thinkback" skill with mode=regenerate to create a completel
+    6  C:\Code_CLI\src\commands\init.ts                              const OLD_INIT_PROMPT = `Please analyze this codebase and create a CLAUDE.md file, which will be given to future instanc
+   25  C:\Code_CLI\src\commands\init.ts                              This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+   28  C:\Code_CLI\src\commands\init.ts                              const NEW_INIT_PROMPT = `Set up a minimal CLAUDE.md (and optionally skills and hooks) for this repo. CLAUDE.md is loaded
+  128  C:\Code_CLI\src\commands\init.ts                              This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+  217  C:\Code_CLI\src\commands\init.ts                              Then tell the user that you'll be introducing a few more suggestions for optimizing their codebase and Claude Code setup
+  223  C:\Code_CLI\src\commands\init.ts                              - To help you create skills and optimize existing skills using evals, Claude Code has an official skill-creator plugin y
+  430  C:\Code_CLI\src\commands\insights.ts                          const FACET_EXTRACTION_PROMPT = `Analyze this Claude Code session and extract structured facets.
+  870  C:\Code_CLI\src\commands\insights.ts                          const SUMMARIZE_CHUNK_PROMPT = `Summarize this portion of a Claude Code session transcript. Focus on:
+ 1339  C:\Code_CLI\src\commands\insights.ts                          prompt: `Analyze this Claude Code usage data and identify project areas.
+ 1344  C:\Code_CLI\src\commands\insights.ts                          {"name": "Area name", "session_count": N, "description": "2-3 sentences about what was worked on and how Claude Code was
+ 1353  C:\Code_CLI\src\commands\insights.ts                          prompt: `Analyze this Claude Code usage data and describe the user's interaction style.
+ 1357  C:\Code_CLI\src\commands\insights.ts                          "narrative": "2-3 paragraphs analyzing HOW the user interacts with Claude Code. Use second person 'you'. Describe patter
+ 1364  C:\Code_CLI\src\commands\insights.ts                          prompt: `Analyze this Claude Code usage data and identify what's working well for this user. Use second person ("you").
+ 1379  C:\Code_CLI\src\commands\insights.ts                          prompt: `Analyze this Claude Code usage data and identify friction points for this user. Use second person ("you").
+ 1394  C:\Code_CLI\src\commands\insights.ts                          prompt: `Analyze this Claude Code usage data and suggest improvements.
+ 1437  C:\Code_CLI\src\commands\insights.ts                          prompt: `Analyze this Claude Code usage data and identify future opportunities.
+ 1454  C:\Code_CLI\src\commands\insights.ts                          prompt: `Analyze this Claude Code usage data and suggest product improvements for the CC team.
+ 1468  C:\Code_CLI\src\commands\insights.ts                          prompt: `Analyze this Claude Code usage data and suggest model behavior improvements.
+ 1484  C:\Code_CLI\src\commands\insights.ts                          prompt: `Analyze this Claude Code usage data and find a memorable moment.
+ 1738  C:\Code_CLI\src\commands\insights.ts                          const atAGlancePrompt = `You're writing an "At a Glance" summary for a Claude Code usage insights report for Claude Code
+ 1746  C:\Code_CLI\src\commands\insights.ts                          3. **Quick wins to try** - Specific Claude Code features they could try from the examples below, or a workflow technique
+ 2009  C:\Code_CLI\src\commands\insights.ts                          <h2 id="section-usage">How You Use Claude Code</h2>
+ 2073  C:\Code_CLI\src\commands\insights.ts                          <p style="font-size: 12px; color: #64748b; margin-bottom: 12px;">Just copy this into Claude Code to add it to your CLAUD
+ 2098  C:\Code_CLI\src\commands\insights.ts                          <p style="font-size: 13px; color: #64748b; margin-bottom: 12px;">Just copy this into Claude Code and it'll set it up for
+ 2132  C:\Code_CLI\src\commands\insights.ts                          <h2 id="section-patterns">New Ways to Use Claude Code</h2>
+ 2133  C:\Code_CLI\src\commands\insights.ts                          <p style="font-size: 13px; color: #64748b; margin-bottom: 12px;">Just copy this into Claude Code and it'll walk you thro
+ 2146  C:\Code_CLI\src\commands\insights.ts                          <div class="prompt-label">Paste into Claude Code:</div>
+ 2181  C:\Code_CLI\src\commands\insights.ts                          ${opp.copyable_prompt ? `<div class="pattern-prompt"><div class="prompt-label">Paste into Claude Code:</div><code>${esca
+ 2488  C:\Code_CLI\src\commands\insights.ts                          <title>Claude Code Insights</title>
+ 2494  C:\Code_CLI\src\commands\insights.ts                          <h1>Claude Code Insights</h1>
+ 2560  C:\Code_CLI\src\commands\insights.ts                          No parallel session usage detected. You typically work with one Claude Code session at a time.
+ 2579  C:\Code_CLI\src\commands\insights.ts                          You run multiple Claude Code sessions simultaneously. Multi-clauding is detected when sessions
+ 3042  C:\Code_CLI\src\commands\insights.ts                          description: 'Generate a report analyzing your Claude Code sessions',
+ 3144  C:\Code_CLI\src\commands\insights.ts                          const header = `# Claude Code Insights
+ 3159  C:\Code_CLI\src\commands\insights.ts                          text: `The user just ran /insights to generate a usage report analyzing their Claude Code sessions.
+  213  C:\Code_CLI\src\commands\install.tsx                          setTimeout(onDone, 2000, 'Claude Code installation completed successfully', {
+  218  C:\Code_CLI\src\commands\install.tsx                          setTimeout(onDone, 3000, 'Claude Code installation failed', {
+  229  C:\Code_CLI\src\commands\install.tsx                          Installing Claude Code native build {state.version}...
+  240  C:\Code_CLI\src\commands\install.tsx                          Claude Code successfully installed!
+  282  C:\Code_CLI\src\commands\install.tsx                          description: 'Install Claude Code native build',
+    6  C:\Code_CLI\src\commands\review.ts                            // user triggers, so the description carries "Claude Code on the web" + URL.
+   51  C:\Code_CLI\src\commands\review.ts                            description: `~10–20 min · Finds and verifies bugs in your branch. Runs in Claude Code on the web. See ${CCR_TERMS_URL}`
+    6  C:\Code_CLI\src\commands\statusline.tsx                       description: "Set up Claude Code's status line UI",
+  118  C:\Code_CLI\src\commands\ultraplan.tsx                        value: [`Ultraplan approved — executing in Claude Code on the web. Follow along at: ${url}`, '', 'Results will land as a
+  187  C:\Code_CLI\src\commands\ultraplan.tsx                        return `${DIAMOND_OPEN} ultraplan\n${prefix}Starting Claude Code on the web…`;
+  190  C:\Code_CLI\src\commands\ultraplan.tsx                        return `${DIAMOND_OPEN} ultraplan · Monitor progress in Claude Code on the web ${url}\nYou can continue working — when t
+  275  C:\Code_CLI\src\commands\ultraplan.tsx                        'Usage: /ultraplan \\<prompt\\>, or include "ultraplan" anywhere', 'in your prompt', '', 'Advanced multi-agent plan mode
+  464  C:\Code_CLI\src\commands\ultraplan.tsx                        description: `~10–30 min · Claude Code on the web drafts an advanced plan you can edit and approve. See ${CCR_TERMS_URL}
+   45  C:\Code_CLI\src\components\design-system\LoadingState.tsx     *   subtitle="Fetching your Claude Code sessions..."
+   93  C:\Code_CLI\src\components\DesktopUpsell\DesktopUpsellStartup.tsx  label: "Open in Claude Code Desktop",
+  123  C:\Code_CLI\src\components\DesktopUpsell\DesktopUpsellStartup.tsx  t6 = <Box marginBottom={1}><Text>Same Claude Code with visual diffs, live app preview, parallel sessions, and more.</Tex
+  138  C:\Code_CLI\src\components\DesktopUpsell\DesktopUpsellStartup.tsx  t8 = <PermissionDialog title="Try Claude Code Desktop"><Box flexDirection="column" paddingX={2} paddingY={1}>{t6}<Select
+   53  C:\Code_CLI\src\components\FeedbackSurvey\TranscriptSharePrompt.tsx  t3 = <Box><Text color="ansi:cyan">{BLACK_CIRCLE} </Text><Text bold={true}>Can Anthropic look at your session transcript 
+  141  C:\Code_CLI\src\components\HelpV2\HelpV2.tsx                  t6 = <Tabs title={false ? "/help" : `Claude Code v${MACRO.VERSION}`} color="professionalBlue" defaultTab="general">{tabs
+  138  C:\Code_CLI\src\components\LogoV2\ChannelsNotice.tsx          t2 = <Text dimColor={true}>Experimental · inbound messages will be pushed into this session, this carries prompt injecti
+   91  C:\Code_CLI\src\components\LogoV2\CondensedLogo.tsx           t5 = <Text bold={true}>Claude Code</Text>;
+   42  C:\Code_CLI\src\components\LogoV2\feedConfigs.tsx             const emptyMessage = "external" === 'ant' ? 'Unable to fetch latest claude-cli-internal commits' : 'Check the Claude Cod
+   76  C:\Code_CLI\src\components\LogoV2\feedConfigs.tsx             const subtitle = reward ? `Share Claude Code and earn ${formatCreditAmount(reward)} of extra usage` : 'Share Claude Code
+   63  C:\Code_CLI\src\components\LogoV2\GuestPassesUpsell.tsx       t0 = <Text dimColor={true}><Text color="claude">[✻]</Text> <Text color="claude">[✻]</Text>{" "}<Text color="claude">[✻]<
+  251  C:\Code_CLI\src\components\LogoV2\LogoV2.tsx                  const borderTitle = ` ${color("claude", userTheme)("Claude Code")} ${color("inactive", userTheme)(`v${version}`)} `;
+  252  C:\Code_CLI\src\components\LogoV2\LogoV2.tsx                  const compactBorderTitle = color("claude", userTheme)(" Claude Code ");
+   12  C:\Code_CLI\src\components\LogoV2\WelcomeV2.tsx               t0 = <AppleTerminalWelcomeV2 theme={theme} welcomeMessage="Welcome to Claude Code" />;
+   31  C:\Code_CLI\src\components\LogoV2\WelcomeV2.tsx               t0 = <Text><Text color="claude">{"Welcome to Claude Code"} </Text><Text dimColor={true}>v{MACRO.VERSION} </Text></Text>;
+  116  C:\Code_CLI\src\components\LogoV2\WelcomeV2.tsx               t0 = <Text><Text color="claude">{"Welcome to Claude Code"} </Text><Text dimColor={true}>v{MACRO.VERSION} </Text></Text>;
+   99  C:\Code_CLI\src\components\ManagedSettingsSecurityDialog\ManagedSettingsSecurityDialog.tsx  label: "No, exit Claude Code",
+  257  C:\Code_CLI\src\components\mcp\ElicitationDialog.tsx          useNotifyAfterTimeout('Claude Code needs your input', 'elicitation_dialog');
+ 1007  C:\Code_CLI\src\components\mcp\ElicitationDialog.tsx          useNotifyAfterTimeout('Claude Code needs your input', 'elicitation_url_dialog');
+  105  C:\Code_CLI\src\components\mcp\MCPRemoteServerMenu.tsx        onComplete?.('Authentication successful, but server still requires authentication. You may need to manually restart Clau
+  107  C:\Code_CLI\src\components\mcp\MCPRemoteServerMenu.tsx        onComplete?.('Authentication successful, but server reconnection failed. You may need to manually restart Claude Code fo
+  284  C:\Code_CLI\src\components\mcp\MCPRemoteServerMenu.tsx        onComplete?.('Authentication successful, but server still requires authentication. You may need to manually restart Clau
+  288  C:\Code_CLI\src\components\mcp\MCPRemoteServerMenu.tsx        onComplete?.('Authentication successful, but server reconnection failed. You may need to manually restart Claude Code fo
+  210  C:\Code_CLI\src\components\mcp\MCPSettings.tsx                const defaultTab = viewState.server.transport === "claudeai-proxy" ? "claude.ai" : "Claude Code";
+  169  C:\Code_CLI\src\components\Passes\Passes.tsx                  {referrerReward ? `Share a free week of Claude Code with friends. If they love it and subscribe, you'll get ${formatCred
+  164  C:\Code_CLI\src\components\permissions\ComputerUseApproval\ComputerUseApproval.tsx  t7 = <Text dimColor={true}>Grant the missing permissions in System Settings, then select "Try again". macOS may require 
+  733  C:\Code_CLI\src\components\permissions\ExitPlanModePermissionRequest\ExitPlanModePermissionRequest.tsx  label: 'No, refine with Ultraplan on Claude Code on the web',
+   43  C:\Code_CLI\src\components\permissions\rules\AddWorkspaceDirectory.tsx  t0 = <Text dimColor={true}>Claude Code will be able to read files in this directory and make edits when auto-accept edit
+  391  C:\Code_CLI\src\components\permissions\rules\PermissionRuleList.tsx  allow: "Claude Code won't ask before using allowed tools.",
+  392  C:\Code_CLI\src\components\permissions\rules\PermissionRuleList.tsx  ask: "Claude Code will always ask for confirmation before using these tools.",
+  393  C:\Code_CLI\src\components\permissions\rules\PermissionRuleList.tsx  deny: "Claude Code will always reject requests to use denied tools."
+ 1101  C:\Code_CLI\src\components\permissions\rules\PermissionRuleList.tsx  t28 = <Text>Claude Code can read files in the workspace, and make edits when auto-accept edits is on.</Text>;
+   71  C:\Code_CLI\src\components\permissions\rules\RemoveWorkspaceDirectory.tsx  t4 = <Text>Claude Code will no longer have access to files in this directory.</Text>;
+  131  C:\Code_CLI\src\components\permissions\PermissionRequest.tsx  return 'Claude Code needs your approval for the plan';
+  134  C:\Code_CLI\src\components\permissions\PermissionRequest.tsx  return 'Claude Code wants to enter plan mode';
+  140  C:\Code_CLI\src\components\permissions\PermissionRequest.tsx  return 'Claude Code needs your attention';
+  764  C:\Code_CLI\src\components\PromptInput\PromptInput.tsx        text: 'This prompt will launch an ultraplan session in Claude Code on the web',
+ 1104  C:\Code_CLI\src\components\Settings\Config.tsx                // processes but ignored by Claude Code itself (see auth.ts).
+   47  C:\Code_CLI\src\components\tasks\RemoteSessionDetailDialog.tsx  return 'Review the plan in Claude Code on the web';
+  171  C:\Code_CLI\src\components\tasks\RemoteSessionDetailDialog.tsx  t7 = <Text dimColor={true}>This will terminate the Claude Code on the web session.</Text>;
+  314  C:\Code_CLI\src\components\tasks\RemoteSessionDetailDialog.tsx  label: "Review in Claude Code on the web",
+  598  C:\Code_CLI\src\components\tasks\RemoteSessionDetailDialog.tsx  label: "Open in Claude Code on the web",
+  604  C:\Code_CLI\src\components\tasks\RemoteSessionDetailDialog.tsx  label: "Open in Claude Code on the web",
+  209  C:\Code_CLI\src\components\TrustDialog\TrustDialog.tsx        t18 = <Text>Claude Code{"'"}ll be able to read, edit, and execute files here.</Text>;
+   53  C:\Code_CLI\src\components\BypassPermissionsModeDialog.tsx    t3 = <Box flexDirection="column" gap={1}><Text>In Bypass Permissions mode, Claude Code will not ask for your approval be
+   73  C:\Code_CLI\src\components\BypassPermissionsModeDialog.tsx    t5 = <Dialog title="WARNING: Claude Code running in Bypass Permissions mode" color="error" onCancel={handleEscape}>{t3}<
+   59  C:\Code_CLI\src\components\ClaudeInChromeOnboarding.tsx       t5 = <Text>Claude in Chrome works with the Chrome extension to let you control your browser directly from Claude Code. Y
+   77  C:\Code_CLI\src\components\ClaudeMdExternalIncludesDialog.tsx  t8 = <Text dimColor={true}>Important: Only use Claude Code with files you trust. Accessing untrusted files may pose secu
+  244  C:\Code_CLI\src\components\ConsoleOAuthFlow.tsx               message: 'Claude Code login successful',
+  367  C:\Code_CLI\src\components\ConsoleOAuthFlow.tsx               const t1 = startingMessage ? startingMessage : "Claude Code can be used with your Claude subscription or billed based on
+  463  C:\Code_CLI\src\components\ConsoleOAuthFlow.tsx               t2 = <Text>Claude Code supports Amazon Bedrock, Microsoft Foundry, and Vertex AI. Set the required environment variables
+  557  C:\Code_CLI\src\components\ConsoleOAuthFlow.tsx               t1 = <Box flexDirection="column" gap={1}><Box><Spinner /><Text>Creating API key for Claude Code…</Text></Box></Box>;
+  364  C:\Code_CLI\src\components\Feedback.tsx                       Claude Code&apos;s functionality (eg. to reduce the risk of bugs
+  450  C:\Code_CLI\src\components\Feedback.tsx                       systemPrompt: asSystemPrompt(['Generate a concise, technical issue title (max 80 chars) for a public GitHub issue based 
+   73  C:\Code_CLI\src\components\IdeOnboardingDialog.tsx            t6 = <>{t5}<Text>Welcome to Claude Code for {ideName}</Text></>;
+  103  C:\Code_CLI\src\components\IdeOnboardingDialog.tsx            t11 = <Text>• Review Claude Code's changes{" "}{t10}{" "}<Text color="diffRemovedWord">-22</Text> in the comfort of your
+  268  C:\Code_CLI\src\components\ModelPicker.tsx                    const t16 = headerText ?? "Switch between Claude models. Applies to this session and future Claude Code sessions. For ot
+  101  C:\Code_CLI\src\components\Onboarding.tsx                     // processes but ignored by Claude Code itself (see auth.ts).
+  149  C:\Code_CLI\src\components\Onboarding.tsx                     <Text bold>Use Claude Code&apos;s terminal setup?</Text>
+   83  C:\Code_CLI\src\components\OutputStylePicker.tsx              t7 = <Box marginTop={1}><Text dimColor={true}>This changes how Claude Code communicates with you</Text></Box>;
+  122  C:\Code_CLI\src\components\ResumeTask.tsx                     <Text bold>Loading Claude Code sessions…</Text>
+  125  C:\Code_CLI\src\components\ResumeTask.tsx                     {retrying ? 'Retrying…' : 'Fetching your Claude Code sessions…'}
+  132  C:\Code_CLI\src\components\ResumeTask.tsx                     Error loading Claude Code sessions
+  146  C:\Code_CLI\src\components\ResumeTask.tsx                     No Claude Code sessions found
+  264  C:\Code_CLI\src\components\ResumeTask.tsx                     <Text dimColor>Sorry, Claude Code encountered an error</Text>
+   97  C:\Code_CLI\src\components\Stats.tsx                          t2 = <Box marginTop={1}><Spinner /><Text> Loading your Claude Code stats…</Text></Box>;
+  245  C:\Code_CLI\src\components\Stats.tsx                          t7 = <Box marginTop={1}><Text color="warning">No stats available yet. Start using Claude Code!</Text></Box>;
+  148  C:\Code_CLI\src\components\TeleportError.tsx                  t9 = <Box flexDirection="column"><Text dimColor={true}>Teleport requires a Claude.ai account.</Text><Text dimColor={true
+   76  C:\Code_CLI\src\components\TeleportRepoMismatchDialog.tsx     t3 = availablePaths.length > 0 ? <><Box flexDirection="column" gap={1}>{errorMessage && <Text color="error">{errorMessag
+   21  C:\Code_CLI\src\components\WorkflowMultiselectDialog.tsx      label: '@Claude Code - Tag @claude in issues and PR comments'
+   24  C:\Code_CLI\src\components\WorkflowMultiselectDialog.tsx      label: 'Claude Code Review - Automated code review on new PRs'
+    1  C:\Code_CLI\src\constants\github-app.ts                       export const PR_TITLE = 'Add Claude Code GitHub Workflow'
+    6  C:\Code_CLI\src\constants\github-app.ts                       export const WORKFLOW_CONTENT = `name: Claude Code
+   38  C:\Code_CLI\src\constants\github-app.ts                       - name: Run Claude Code
+   58  C:\Code_CLI\src\constants\github-app.ts                       export const PR_BODY = `## 🤖 Installing Claude Code GitHub App
+   60  C:\Code_CLI\src\constants\github-app.ts                       This PR adds a GitHub Actions workflow that enables Claude Code integration in our repository.
+   62  C:\Code_CLI\src\constants\github-app.ts                       ### What is Claude Code?
+   64  C:\Code_CLI\src\constants\github-app.ts                       [Claude Code](https://claude.com/claude-code) is an AI coding agent that can help with:
+   96  C:\Code_CLI\src\constants\github-app.ts                       There's more information in the [Claude Code action repo](https://github.com/anthropics/claude-code-action).
+  100  C:\Code_CLI\src\constants\github-app.ts                       export const CODE_REVIEW_PLUGIN_WORKFLOW_CONTENT = `name: Claude Code Review
+  133  C:\Code_CLI\src\constants\github-app.ts                       - name: Run Claude Code Review
+  109  C:\Code_CLI\src\constants\oauth.ts                            * Claude Code uses this URL as its client_id instead of Dynamic Client Registration.
+    3  C:\Code_CLI\src\constants\product.ts                          // Claude Code Remote session URLs
+  217  C:\Code_CLI\src\constants\prompts.ts                          `/help: Get help with using Claude Code`,
+  245  C:\Code_CLI\src\constants\prompts.ts                          `If the user reports a bug, slowness, or unexpected behavior with Claude Code itself (as opposed to asking you to fix th
+  452  C:\Code_CLI\src\constants\prompts.ts                          `You are Claude Code, Anthropic's official CLI for Claude.\n\nCWD: ${getCwd()}\nDate: ${getSessionStartDate()}`,
+  699  C:\Code_CLI\src\constants\prompts.ts                          : `Claude Code is available as a CLI in the terminal, desktop app (Mac/Windows), web app (claude.ai/code), and IDE exten
+  702  C:\Code_CLI\src\constants\prompts.ts                          : `Fast mode for Claude Code uses the same ${FRONTIER_MODEL_NAME} model with faster output. It does NOT switch to a diff
+  758  C:\Code_CLI\src\constants\prompts.ts                          export const DEFAULT_AGENT_PROMPT = `You are an agent for Claude Code, Anthropic's official CLI for Claude. Given the us
+   10  C:\Code_CLI\src\constants\system.ts                           const DEFAULT_PREFIX = `You are Claude Code, Anthropic's official CLI for Claude.`
+   11  C:\Code_CLI\src\constants\system.ts                           const AGENT_SDK_CLAUDE_CODE_PRESET_PREFIX = `You are Claude Code, Anthropic's official CLI for Claude, running within th
+  116  C:\Code_CLI\src\coordinator\coordinatorMode.ts                return `You are Claude Code, an AI assistant that orchestrates software engineering tasks across multiple workers.
+    2  C:\Code_CLI\src\entrypoints\agentSdkTypes.ts                  * Main entrypoint for Claude Code Agent SDK types.
+   40  C:\Code_CLI\src\entrypoints\cli.tsx                           console.log(`${MACRO.VERSION} (Claude Code)`);
+    2  C:\Code_CLI\src\entrypoints\sandboxTypes.ts                   * Sandbox types for the Claude Code Agent SDK
+   33  C:\Code_CLI\src\hooks\notifs\useCanSwitchToExistingSubscription.tsx  jsx: <Text color="suggestion">Use your existing Claude {subscriptionType} plan with Claude Code<Text color="text" dimCol
+    5  C:\Code_CLI\src\hooks\notifs\useNpmDeprecationNotification.tsx  const NPM_DEPRECATION_MESSAGE = 'Claude Code has switched from npm to native installer. Run `claude install` or see http
+   63  C:\Code_CLI\src\hooks\useDiffInIDE.ts                         () => `✻ [Claude Code] ${basename(filePath)} (${sha}) ⧉`,
+  504  C:\Code_CLI\src\hooks\useVoice.ts                             'No audio detected from microphone. Check that the correct input device is selected and that Claude Code has microphone 
+  412  C:\Code_CLI\src\ink\components\App.tsx                        // Emit suspend event for Claude Code to handle. Mostly just has a notification
+  433  C:\Code_CLI\src\ink\components\App.tsx                        // Emit resume event for Claude Code to handle
+    8  C:\Code_CLI\src\keybindings\defaultBindings.ts                * Default keybindings that match current Claude Code behavior.
+   14  C:\Code_CLI\src\keybindings\reservedShortcuts.ts              * Shortcuts that cannot be rebound - they are hardcoded in Claude Code.
+  227  C:\Code_CLI\src\keybindings\schema.ts                         'Claude Code keybindings configuration. Customize keyboard shortcuts by context.',
+   18  C:\Code_CLI\src\memdir\findRelevantMemories.ts                const SELECT_MEMORIES_SYSTEM_PROMPT = `You are selecting memories that will be useful to Claude Code as it processes a u
+   20  C:\Code_CLI\src\memdir\findRelevantMemories.ts                Return a list of filenames for the memories that will clearly be useful to Claude Code as it processes the user's query 
+   23  C:\Code_CLI\src\memdir\findRelevantMemories.ts                - If a list of recently-used tools is provided, do not select memories that are usage reference or API documentation for
+   87  C:\Code_CLI\src\memdir\findRelevantMemories.ts                // When Claude Code is actively using a tool (e.g. mcp__X__spawn),
+  225  C:\Code_CLI\src\screens\Doctor.tsx                            onDone("Claude Code diagnostics dismissed", {
+ 1135  C:\Code_CLI\src\screens\REPL.tsx                              const terminalTitle = sessionTitle ?? agentTitle ?? haikuTitle ?? 'Claude Code';
+ 2683  C:\Code_CLI\src\screens\REPL.tsx                              // title silently fell through to the "Claude Code" default.
+ 4126  C:\Code_CLI\src\screens\REPL.tsx                              process.stdout.write(`\nClaude Code has been suspended. Run \`fg\` to bring Claude Code back.\nNote: ctrl + z now suspen
+ 3296  C:\Code_CLI\src\services\api\claude.ts                        * Query a specific model through the Claude Code infrastructure.
+  198  C:\Code_CLI\src\services\api\errors.ts                        'Your account does not have access to Claude Code. Please run /login.'
+  213  C:\Code_CLI\src\services\api\errors.ts                        * Check if we're in CCR (Claude Code Remote) mode.
+  750  C:\Code_CLI\src\services\api\errors.ts                        // Check for invalid model name error for Ant users. Claude Code may be
+ 1195  C:\Code_CLI\src\services\api\errors.ts                        ? `${API_ERROR_MESSAGE_PREFIX}: Claude Code is unable to respond to this request, which appears to violate our Usage Pol
+ 1196  C:\Code_CLI\src\services\api\errors.ts                        : `${API_ERROR_MESSAGE_PREFIX}: Claude Code is unable to respond to this request, which appears to violate our Usage Pol
+    5  C:\Code_CLI\src\services\api\filesApi.ts                      * Used by the Claude Code agent to download file attachments at session startup.
+    9  C:\Code_CLI\src\services\api\firstTokenDate.ts                * Fetch the user's first Claude Code token date and store in config.
+   10  C:\Code_CLI\src\services\api\firstTokenDate.ts                * This is called after successful login to cache when they started using Claude Code.
+  330  C:\Code_CLI\src\services\api\withRetry.ts                     // TODO: Revisit if the isNonCustomOpusModel check should still exist, or if isNonCustomOpusModel is a stale artifact of
+   18  C:\Code_CLI\src\services\lsp\manager.ts                       * Initialized during Claude Code startup.
+   60  C:\Code_CLI\src\services\lsp\manager.ts                       * asynchronously during Claude Code startup. Use getInitializationStatus() to
+  138  C:\Code_CLI\src\services\lsp\manager.ts                       * This function is called during Claude Code startup. It synchronously creates
+  258  C:\Code_CLI\src\services\lsp\manager.ts                       * This should be called during Claude Code shutdown. Stops all running LSP servers
+  368  C:\Code_CLI\src\services\mcp\auth.ts                          * Per RFC 7009, public clients (like Claude Code) should authenticate by including
+ 1145  C:\Code_CLI\src\services\mcp\auth.ts                          `<h1>Authentication Successful</h1><p>You can close this window. Return to Claude Code.</p>`,
+ 1419  C:\Code_CLI\src\services\mcp\auth.ts                          client_name: `Claude Code (${this.serverName})`,
+  988  C:\Code_CLI\src\services\mcp\client.ts                        title: 'Claude Code',
+ 3283  C:\Code_CLI\src\services\mcp\client.ts                        title: 'Claude Code',
+ 1063  C:\Code_CLI\src\services\mcp\config.ts                        * Get Claude Code MCP configurations (excludes claude.ai servers from the
+ 1069  C:\Code_CLI\src\services\mcp\config.ts                        * @returns Claude Code server configurations with appropriate scopes
+    5  C:\Code_CLI\src\services\mcp\SdkControlTransport.ts           * to communicate with the Claude Code CLI process through control messages.
+  857  C:\Code_CLI\src\services\mcp\useManageMCPConnections.ts       // Two-phase loading: Claude Code configs first (fast), then claude.ai configs (may be slow)
+  875  C:\Code_CLI\src\services\mcp\useManageMCPConnections.ts       // Phase 1: Load Claude Code configs. Plugin MCP servers that duplicate a
+  889  C:\Code_CLI\src\services\mcp\useManageMCPConnections.ts       // Start connecting to Claude Code servers (don't wait - runs concurrently with Phase 2)
+  258  C:\Code_CLI\src\services\PromptSuggestion\promptSuggestion.ts  const SUGGESTION_PROMPT = `[SUGGESTION MODE: Suggest what the user might naturally type next into Claude Code.]
+    4  C:\Code_CLI\src\services\settingsSync\index.ts                * Syncs user settings and memory files across Claude Code environments.
+  358  C:\Code_CLI\src\services\tips\tipRegistry.ts                  'Paste images into Claude Code using control+v (not cmd+v!)',
+  440  C:\Code_CLI\src\services\tips\tipRegistry.ts                  'Run Claude Code locally or remotely using the Claude desktop app: clau.de/desktop',
+  448  C:\Code_CLI\src\services\tips\tipRegistry.ts                  return `Continue your session in Claude Code Desktop with ${blue('/desktop')}`
+  469  C:\Code_CLI\src\services\tips\tipRegistry.ts                  '/mobile to use Claude Code from the Claude app on your phone',
+  596  C:\Code_CLI\src\services\tips\tipRegistry.ts                  ? `Share Claude Code and earn ${claude(formatCreditAmount(reward))} of extra usage · ${claude('/passes')}`
+   38  C:\Code_CLI\src\services\notifier.ts                          const DEFAULT_TITLE = 'Claude Code'
+  282  C:\Code_CLI\src\services\rateLimitMessages.ts                 return '/upgrade to keep using Claude Code'
+  265  C:\Code_CLI\src\services\voice.ts                             'Voice mode requires microphone access, but no audio device is available in this environment.\n\nTo use voice mode, run 
+  285  C:\Code_CLI\src\services\voice.ts                             'Voice mode could not access an audio device in WSL.\n\nWSL2 with WSLg (Windows 11) provides audio via PulseAudio — if y
+    6  C:\Code_CLI\src\services\voiceStreamSTT.ts                    // OAuth credentials as Claude Code.  The endpoint uses conversation_engine
+   99  C:\Code_CLI\src\services\voiceStreamSTT.ts                    // voice_stream uses the same OAuth as Claude Code — available when the
+   17  C:\Code_CLI\src\skills\bundled\debug.ts                       ? 'Debug your current Claude Code session by reading the session debug log. Includes all event logging'
+   71  C:\Code_CLI\src\skills\bundled\debug.ts                       Help the user debug an issue they're encountering in this current Claude Code session.
+   96  C:\Code_CLI\src\skills\bundled\debug.ts                       3. Consider launching the ${CLAUDE_CODE_GUIDE_AGENT_TYPE} subagent to understand the relevant Claude Code features
+  176  C:\Code_CLI\src\skills\bundled\scheduleRemoteAgents.ts        You are helping the user schedule, update, list, or run **remote** Claude Code agents. These are NOT local cron jobs — e
+  330  C:\Code_CLI\src\skills\bundled\scheduleRemoteAgents.ts        'When the user wants to schedule a recurring remote agent, set up automated tasks, create a cron job for Claude Code, or
+    6  C:\Code_CLI\src\skills\bundled\stuck.ts                       const STUCK_PROMPT = `# /stuck — diagnose frozen/slow Claude Code sessions
+    8  C:\Code_CLI\src\skills\bundled\stuck.ts                       The user thinks another Claude Code session on this machine is frozen, stuck, or very slow. Investigate and post a repor
+   12  C:\Code_CLI\src\skills\bundled\stuck.ts                       Scan for other Claude Code processes (excluding the current one — PID is in \`process.pid\` but for shell commands just 
+   24  C:\Code_CLI\src\skills\bundled\stuck.ts                       1. **List all Claude Code processes** (macOS/Linux):
+   48  C:\Code_CLI\src\skills\bundled\stuck.ts                       1. **Top-level message** — one short line: hostname, Claude Code version, and a terse symptom (e.g. "session PID 12345 p
+   69  C:\Code_CLI\src\skills\bundled\stuck.ts                       '[ANT-ONLY] Investigate frozen/stuck/slow Claude Code sessions on this machine and post a diagnostic report to #claude-c
+  112  C:\Code_CLI\src\skills\bundled\updateConfig.ts                Hooks run commands at specific points in Claude Code's lifecycle.
+  309  C:\Code_CLI\src\skills\bundled\updateConfig.ts                Modify Claude Code configuration by updating settings.json files.
+  449  C:\Code_CLI\src\skills\bundled\updateConfig.ts                'Use this skill to configure the Claude Code harness via settings.json. Automated behaviors ("from now on when X", "each
+   30  C:\Code_CLI\src\tools\AgentTool\built-in\claudeCodeGuideAgent.ts  return `You are the Claude guide agent. Your primary responsibility is helping users understand and use Claude Code, the
+   34  C:\Code_CLI\src\tools\AgentTool\built-in\claudeCodeGuideAgent.ts  1. **Claude Code** (the CLI tool): Installation, configuration, hooks, skills, MCP servers, keyboard shortcuts, IDE inte
+   36  C:\Code_CLI\src\tools\AgentTool\built-in\claudeCodeGuideAgent.ts  2. **Claude Agent SDK**: A framework for building custom AI agents based on Claude Code technology. Available for Node.j
+   42  C:\Code_CLI\src\tools\AgentTool\built-in\claudeCodeGuideAgent.ts  - **Claude Code docs** (${CLAUDE_CODE_DOCS_MAP_URL}): Fetch this for questions about the Claude Code CLI tool, including
+  100  C:\Code_CLI\src\tools\AgentTool\built-in\claudeCodeGuideAgent.ts  whenToUse: `Use this agent when the user asks questions ("Can Claude...", "Does Claude...", "How do I...") about: (1) Cl
+   24  C:\Code_CLI\src\tools\AgentTool\built-in\exploreAgent.ts      return `You are a file search specialist for Claude Code, Anthropic's official CLI for Claude. You excel at thoroughly n
+    3  C:\Code_CLI\src\tools\AgentTool\built-in\generalPurposeAgent.ts  const SHARED_PREFIX = `You are an agent for Claude Code, Anthropic's official CLI for Claude. Given the user's message, 
+   21  C:\Code_CLI\src\tools\AgentTool\built-in\planAgent.ts         return `You are a software architect and planning specialist for Claude Code. Your role is to explore the codebase and d
+    3  C:\Code_CLI\src\tools\AgentTool\built-in\statuslineSetup.ts   const STATUSLINE_SYSTEM_PROMPT = `You are a status line setup agent for Claude Code. Your job is to create or update the
+   50  C:\Code_CLI\src\tools\AgentTool\built-in\statuslineSetup.ts   "version": "string",        // Claude Code app version (e.g., "1.0.71")
+  137  C:\Code_CLI\src\tools\AgentTool\built-in\statuslineSetup.ts   "Use this agent to configure the user's Claude Code status line setting.",
+  774  C:\Code_CLI\src\tools\BashTool\BashTool.tsx                   // Claude Code hints protocol: CLIs/SDKs gated on CLAUDECODE=1 emit a
+  622  C:\Code_CLI\src\tools\BashTool\pathValidation.ts              message: `${command} with flags requires manual approval to ensure path safety. For security, Claude Code cannot automat
+  648  C:\Code_CLI\src\tools\BashTool\pathValidation.ts              message: `Commands that change directories and perform write operations require explicit approval to ensure paths are ev
+  677  C:\Code_CLI\src\tools\BashTool\pathValidation.ts              : `${command} in '${resolvedPath}' was blocked. For security, Claude Code may only ${ACTION_VERBS[command]} the allowed 
+  938  C:\Code_CLI\src\tools\BashTool\pathValidation.ts              message: `Commands that change directories and write via output redirection require explicit approval to ensure paths ar
+  972  C:\Code_CLI\src\tools\BashTool\pathValidation.ts              : `Output redirection to '${resolvedPath}' was blocked. For security, Claude Code may only write to files in the allowed
+   69  C:\Code_CLI\src\tools\ConfigTool\ConfigTool.ts                searchHint: 'get or set Claude Code settings (theme, model)',
+    9  C:\Code_CLI\src\tools\ConfigTool\prompt.ts                    export const DESCRIPTION = 'Get or set Claude Code configuration settings.'
+   50  C:\Code_CLI\src\tools\ConfigTool\prompt.ts                    return `Get or set Claude Code configuration settings.
+   52  C:\Code_CLI\src\tools\ConfigTool\prompt.ts                    View or change Claude Code settings. Use when the user requests configuration changes, asks about current settings, or w
+   40  C:\Code_CLI\src\tools\FileReadTool\prompt.ts                  - This tool allows Claude Code to read images (eg PNG, JPG, etc). When reading an image file the contents are presented 
+ 1763  C:\Code_CLI\src\tools\PowerShellTool\pathValidation.ts        : `${canonical} targeting '${resolvedPath}' was blocked. For security, Claude Code may only access files in the allowed 
+ 1876  C:\Code_CLI\src\tools\PowerShellTool\pathValidation.ts        : `${canonical} targeting '${resolvedPath}' was blocked. For security, Claude Code may only access files in the allowed 
+ 1963  C:\Code_CLI\src\tools\PowerShellTool\pathValidation.ts        : `Output redirection to '${resolvedPath}' was blocked. For security, Claude Code may only write to files in the allowed
+ 2016  C:\Code_CLI\src\tools\PowerShellTool\pathValidation.ts        : `Output redirection to '${resolvedPath}' was blocked. For security, Claude Code may only write to files in the allowed
+  564  C:\Code_CLI\src\tools\PowerShellTool\PowerShellTool.tsx       // Claude Code hints protocol: CLIs/SDKs gated on CLAUDECODE=1 emit a
+    4  C:\Code_CLI\src\tools\RemoteTriggerTool\prompt.ts             'Manage scheduled remote Claude Code agents (triggers) via the claude.ai CCR API. Auth is handled in-process — the token
+  399  C:\Code_CLI\src\tools\shared\spawnMultiAgent.ts               // Build the command to spawn Claude Code with teammate identity
+  606  C:\Code_CLI\src\tools\shared\spawnMultiAgent.ts               // Build the command to spawn Claude Code with teammate identity
+ 1035  C:\Code_CLI\src\tools\shared\spawnMultiAgent.ts               * Handle spawn operation - creates a new Claude Code instance.
+   23  C:\Code_CLI\src\tools\WebFetchTool\utils.ts                   super(`Claude Code is unable to fetch from ${domain}`)
+  103  C:\Code_CLI\src\tools\WebFetchTool\utils.ts                   // which provides a primary security boundary. In addition, Claude Code has
+   76  C:\Code_CLI\src\types\generated\events_mono\claude_code\v1\claude_code_internal_event.ts  * ClaudeCodeInternalEvent represents events logged from Claude Code via Statsig
+    7  C:\Code_CLI\src\types\ids.ts                                  * A session ID uniquely identifies a Claude Code session.
+  439  C:\Code_CLI\src\utils\bash\commands.ts                        # Claude Code Code Bash command prefix detection
+  441  C:\Code_CLI\src\utils\bash\commands.ts                        This document defines risk levels for actions that the Claude Code agent may take. This classification system is part of
+  266  C:\Code_CLI\src\utils\bash\ShellSnapshot.ts                   * Generates Claude Code specific snapshot content
+  353  C:\Code_CLI\src\utils\bash\ShellSnapshot.ts                   // Generate the user content and Claude Code content
+  432  C:\Code_CLI\src\utils\bash\ShellSnapshot.ts                   `Shell config file not found: ${configFile}, creating snapshot with Claude Code defaults only`,
+  112  C:\Code_CLI\src\utils\claudeInChrome\mcpServer.ts             'Authentication error occurred. Please ensure you are logged into the Claude browser extension with the same claude.ai a
+  116  C:\Code_CLI\src\utils\claudeInChrome\mcpServer.ts             return `Browser extension is not connected. Please ensure the Claude browser extension is installed and running (${EXTEN
+  184  C:\Code_CLI\src\utils\claudeInChrome\setup.ts                 return [join(appData, 'Claude Code', 'ChromeNativeHost')]
+  201  C:\Code_CLI\src\utils\claudeInChrome\setup.ts                 description: 'Claude Code Browser Extension Native Host',
+  320  C:\Code_CLI\src\utils\claudeInChrome\setup.ts                 REM Generated by Claude Code - do not edit manually
+  325  C:\Code_CLI\src\utils\claudeInChrome\setup.ts                 # Generated by Claude Code - do not edit manually
+    7  C:\Code_CLI\src\utils\computerUse\common.ts                   * Sentinel bundle ID for the frontmost gate. Claude Code is a terminal — it has
+   34  C:\Code_CLI\src\utils\deepLink\registerProtocol.ts            const APP_NAME = 'Claude Code URL Handler'
+   36  C:\Code_CLI\src\utils\deepLink\registerProtocol.ts            const MACOS_APP_NAME = 'Claude Code URL Handler.app'
+  111  C:\Code_CLI\src\utils\deepLink\registerProtocol.ts            <string>Claude Code Deep Link</string>
+  149  C:\Code_CLI\src\utils\deepLink\registerProtocol.ts            Comment=Handle ${DEEP_LINK_PROTOCOL}:// deep links for Claude Code
+    4  C:\Code_CLI\src\utils\deepLink\terminalLauncher.ts            * Detects the user's preferred terminal emulator and launches Claude Code
+  197  C:\Code_CLI\src\utils\deepLink\terminalLauncher.ts            * Launch Claude Code in the detected terminal emulator.
+  276  C:\Code_CLI\src\utils\filePersistence\filePersistence.ts      * not normal Claude Code CLI users.
+  108  C:\Code_CLI\src\utils\hooks\execAgentHook.ts                  `You are verifying a stop condition in Claude Code. Your task is to verify that the agent completed the given plan. The 
+   65  C:\Code_CLI\src\utils\hooks\execPromptHook.ts                 `You are evaluating a hook in Claude Code.
+  186  C:\Code_CLI\src\utils\hooks\hooksSettings.ts                  return 'Built-in hooks (registered internally by Claude Code)'
+    4  C:\Code_CLI\src\utils\nativeInstaller\pidLock.ts              * This module provides PID-based locking for running Claude Code versions.
+  224  C:\Code_CLI\src\utils\permissions\filesystem.ts               // Always ask when Claude Code tries to edit its own config files
+  322  C:\Code_CLI\src\utils\permissions\filesystem.ts               * This is a per-user temporary directory used by Claude Code for all temp files.
+  611  C:\Code_CLI\src\utils\permissions\filesystem.ts               * - MCP CLI state files (managed internally by Claude Code)
+    2  C:\Code_CLI\src\utils\plugins\marketplaceManager.ts           * Marketplace manager for Claude Code plugins
+  314  C:\Code_CLI\src\utils\plugins\marketplaceManager.ts           // corrupted user config isn't a Claude Code bug, shouldn't hit the error file.
+ 2144  C:\Code_CLI\src\utils\plugins\marketplaceManager.ts           `Claude Code version. Run 'claude marketplace remove ${name}' and ` +
+    4  C:\Code_CLI\src\utils\plugins\pluginLoader.ts                 * This module is responsible for discovering, loading, and validating Claude Code plugins
+  326  C:\Code_CLI\src\utils\plugins\schemas.ts                      * Claude Code behavior at various lifecycle events.
+ 1231  C:\Code_CLI\src\utils\plugins\schemas.ts                      * is a cache-dir entry managed by Claude Code and subject to rm/re-clone.
+ 1468  C:\Code_CLI\src\utils\plugins\schemas.ts                      * Maintained automatically by Claude Code, not edited by users.
+ 1471  C:\Code_CLI\src\utils\plugins\schemas.ts                      * the current schema version, Claude Code will update the file on next startup.
+  235  C:\Code_CLI\src\utils\plugins\validatePlugin.ts               `not plugin.json. It's harmless here but unused — Claude Code ` +
+  264  C:\Code_CLI\src\utils\plugins\validatePlugin.ts               `Plugin name "${manifest.name}" is not kebab-case. Claude Code accepts ` +
+   84  C:\Code_CLI\src\utils\sandbox\sandbox-adapter.ts              * Resolve Claude Code-specific path patterns for sandbox-runtime.
+   86  C:\Code_CLI\src\utils\sandbox\sandbox-adapter.ts              * Claude Code uses special path prefixes in permission rules:
+  167  C:\Code_CLI\src\utils\sandbox\sandbox-adapter.ts              * Convert Claude Code settings format to SandboxRuntimeConfig format
+  231  C:\Code_CLI\src\utils\sandbox\sandbox-adapter.ts              // This blocks settings in the original working directory (where Claude Code started)
+    7  C:\Code_CLI\src\utils\secureStorage\keychainPrefetch.ts       *   1. "Claude Code-credentials" (OAuth tokens)  — ~32ms
+    8  C:\Code_CLI\src\utils\secureStorage\keychainPrefetch.ts       *   2. "Claude Code" (legacy API key)            — ~33ms
+   40  C:\Code_CLI\src\utils\secureStorage\macOsKeychainHelpers.ts   return `Claude Code${getOauthConfig().OAUTH_FILE_SUFFIX}${serviceSuffix}${dirHash}`
+   11  C:\Code_CLI\src\utils\settings\mdm\constants.ts               /** macOS preference domain for Claude Code MDM profiles. */
+   15  C:\Code_CLI\src\utils\settings\mdm\constants.ts               * Windows registry key paths for Claude Code MDM policies.
+    2  C:\Code_CLI\src\utils\settings\mdm\settings.ts                * MDM (Mobile Device Management) profile enforcement for Claude Code managed settings.
+   43  C:\Code_CLI\src\utils\settings\changeDetector.ts              * it's assumed to be from Claude Code itself and won't trigger a notification.
+  198  C:\Code_CLI\src\utils\settings\constants.ts                   * The JSON Schema URL for Claude Code settings
+  853  C:\Code_CLI\src\utils\settings\settings.ts                    * Settings changes require Claude Code restart, so cache is valid for entire session.
+   66  C:\Code_CLI\src\utils\settings\types.ts                       .describe('Default permission mode when Claude Code needs access'),
+  261  C:\Code_CLI\src\utils\settings\types.ts                       .describe('JSON Schema reference for Claude Code settings'),
+  294  C:\Code_CLI\src\utils\settings\types.ts                       .describe("Claude Code's client_id registered at the IdP"),
+  335  C:\Code_CLI\src\utils\settings\types.ts                       .describe('Environment variables to set for Claude Code sessions'),
+  357  C:\Code_CLI\src\utils\settings\types.ts                       'Each field defaults to the standard Claude Code attribution if not set.',
+  378  C:\Code_CLI\src\utils\settings\types.ts                       .describe('Override the default model used by Claude Code'),
+   39  C:\Code_CLI\src\utils\settings\validateEditTool.ts            message: `Claude Code settings.json validation failed after edit:\n${afterValidation.error}\n\nFull schema:\n${afterVali
+  113  C:\Code_CLI\src\utils\swarm\backends\PaneBackendExecutor.ts   // Build the command to spawn Claude Code with teammate identity
+    4  C:\Code_CLI\src\utils\swarm\teammateInit.ts                   * Handles initialization for Claude Code instances running as teammates in a swarm.
+   19  C:\Code_CLI\src\utils\task\diskOutput.ts                      // pointing to arbitrary files, causing Claude Code on the host to write to those files.
+  324  C:\Code_CLI\src\utils\task\TaskOutput.ts                      return `<bash output unavailable: output file ${this.path} could not be read (${code}). This usually means another Claud
+    2  C:\Code_CLI\src\utils\telemetry\betaSessionTracing.ts         * Beta Session Tracing for Claude Code
+    2  C:\Code_CLI\src\utils\telemetry\perfettoTracing.ts            * Perfetto Tracing for Claude Code (Ant-only)
+   19  C:\Code_CLI\src\utils\telemetry\perfettoTracing.ts            * 3. Run Claude Code normally
+    2  C:\Code_CLI\src\utils\telemetry\sessionTracing.ts             * Session Tracing for Claude Code using OpenTelemetry (BETA)
+    5  C:\Code_CLI\src\utils\telemetry\sessionTracing.ts             * to trace Claude Code workflows. Each user interaction creates a root
+  188  C:\Code_CLI\src\utils\teleport\api.ts                         'Claude Code web sessions require authentication with a Claude.ai account. API key authentication is not sufficient. Ple
+   36  C:\Code_CLI\src\utils\teleport\environments.ts                'Claude Code web sessions require authentication with a Claude.ai account. API key authentication is not sufficient. Ple
+ 3522  C:\Code_CLI\src\utils\attachments.ts                          * Teammates are independent Claude Code sessions running in parallel (swarms),
+   79  C:\Code_CLI\src\utils\attribution.ts                          const defaultAttribution = `🤖 Generated with [Claude Code](${PRODUCT_URL})`
+  287  C:\Code_CLI\src\utils\attribution.ts                          * Format: "🤖 Generated with Claude Code (93% 3-shotted by claude-opus-4-5)"
+  328  C:\Code_CLI\src\utils\attribution.ts                          const defaultAttribution = `🤖 Generated with [Claude Code](${PRODUCT_URL})`
+  369  C:\Code_CLI\src\utils\attribution.ts                          // Build the enhanced attribution: "🤖 Generated with Claude Code (93% 3-shotted by claude-opus-4-5, 2 memories recalled
+  374  C:\Code_CLI\src\utils\attribution.ts                          const summary = `🤖 Generated with [Claude Code](${PRODUCT_URL}) (${claudePercent}% ${promptCount}-shotted by ${shortMod
+   86  C:\Code_CLI\src\utils\autoUpdater.ts                          It looks like your version of Claude Code (${MACRO.VERSION}) needs an update.
+  485  C:\Code_CLI\src\utils\autoUpdater.ts                          You're running Claude Code in WSL but using the Windows NPM installation from /mnt/c/.
+    2  C:\Code_CLI\src\utils\claudeCodeHints.ts                      * Claude Code hints protocol.
+    4  C:\Code_CLI\src\utils\claudeCodeHints.ts                      * CLIs and SDKs running under Claude Code can emit a self-closing
+  126  C:\Code_CLI\src\utils\completionCache.ts                      const content = `${existing}${separator}\n# Claude Code shell completions\n${shell.completionLine}\n`
+  373  C:\Code_CLI\src\utils\config.ts                               firstStartTime?: string // ISO timestamp when Claude Code was first started on this machine
+  396  C:\Code_CLI\src\utils\config.ts                               // Claude Code usage tracking
+  397  C:\Code_CLI\src\utils\config.ts                               claudeCodeFirstTokenDate?: string // ISO timestamp of the user's first Claude Code OAuth token
+  510  C:\Code_CLI\src\utils\config.ts                               // Claude Code hint protocol state (<claude-code-hint /> tags from CLIs/SDKs).
+   73  C:\Code_CLI\src\utils\editor.ts                               * in a separate window and Claude Code stays interactive.
+  126  C:\Code_CLI\src\utils\envUtils.ts                             * Conservative check for whether Claude Code is running inside a protected
+   41  C:\Code_CLI\src\utils\fingerprint.ts                          * Computes 3-character fingerprint for Claude Code attribution.
+  432  C:\Code_CLI\src\utils\git.ts                                  message || `Claude Code auto-stash - ${new Date().toISOString()}`
+    4  C:\Code_CLI\src\utils\hooks.ts                                * in Claude Code's lifecycle.
+   86  C:\Code_CLI\src\utils\managedEnvConstants.ts                  * These are Claude Code specific settings that don't pose security risks.
+  238  C:\Code_CLI\src\utils\messages.ts                             return `Permission to use ${toolName} has been denied because Claude Code is running in don't ask mode. ${DENIAL_WORKARO
+  130  C:\Code_CLI\src\utils\preflightChecks.tsx                     t5 = isChecking && showSpinner ? <Box paddingLeft={1}><Spinner /><Text>Checking connectivity...</Text></Box> : !result?.
+    3  C:\Code_CLI\src\utils\privacyLevel.ts                         * Claude Code generates.
+  162  C:\Code_CLI\src\utils\queryHelpers.ts                         // Only emit for Claude Code Remote for now
+  637  C:\Code_CLI\src\utils\stats.ts                                * Aggregates stats from all Claude Code sessions across all projects.
+   37  C:\Code_CLI\src\utils\systemPrompt.ts                         * 4. Default system prompt (the standard Claude Code prompt)
+    4  C:\Code_CLI\src\utils\teammate.ts                             * These helpers identify whether this Claude Code instance is running as a
+  441  C:\Code_CLI\src\utils\teleport.tsx                            throw new Error('Claude Code web sessions require authentication with a Claude.ai account. API key authentication is not
+  611  C:\Code_CLI\src\utils\teleport.tsx                            throw new TeleportOperationError(`${sessionId} not found.`, `${sessionId} not found.\n${chalk.dim('Run /status in Claude
+   10  C:\Code_CLI\src\utils\terminalPanel.ts                        * Claude Code while the shell keeps running. Next toggle re-attaches to the
+   29  C:\Code_CLI\src\utils\terminalPanel.ts                        * Uses a unique socket per Claude Code instance (based on session ID)
+  112  C:\Code_CLI\src\utils\terminalPanel.ts                        // Bind Meta+J (toggles back to Claude Code from inside the terminal)
+  319  C:\Code_CLI\src\utils\tmuxSocket.ts                           // Any Claude Code instance spawned on this socket will inherit this env var,
+    4  C:\Code_CLI\src\utils\undercover.ts                           * When active, Claude Code adds safety instructions to commit/PR prompts and
+   52  C:\Code_CLI\src\utils\undercover.ts                           - The phrase "Claude Code" or any mention that you are an AI
+   67  C:\Code_CLI\src\utils\undercover.ts                           - "Generated with Claude Code"
+  105  C:\Code_CLI\src\utils\windowsPaths.ts                         `Claude Code was unable to find CLAUDE_CODE_GIT_BASH_PATH path "${process.env.CLAUDE_CODE_GIT_BASH_PATH}"`,
+  121  C:\Code_CLI\src\utils\windowsPaths.ts                         'Claude Code on Windows requires git-bash (https://git-scm.com/downloads/win). If installed but not in PATH, set environ
+  193  C:\Code_CLI\src\commands.ts                                   description: 'Generate a report analyzing your Claude Code sessions',
+   35  C:\Code_CLI\src\history.ts                                    * Claude Code parses history for pasted content references to match back to
+  412  C:\Code_CLI\src\history.ts                                    // Skip history when running in a tmux session spawned by Claude Code's Tungsten tool.
+  205  C:\Code_CLI\src\interactiveHelpers.tsx                        // processes but ignored by Claude Code itself (see auth.ts).
+ 1022  C:\Code_CLI\src\main.tsx                                      console.warn(chalk.yellow('Tip: You can launch Claude Code with just `claude`'));
+ 3401  C:\Code_CLI\src\main.tsx                                      // --remote and --teleport both create/resume Claude Code Web (CCR) sessions.
+ 3808  C:\Code_CLI\src\main.tsx                                      }).version(`${MACRO.VERSION} (Claude Code)`, '-v, --version', 'Output the version number');
+ 3895  C:\Code_CLI\src\main.tsx                                      mcp.command('serve').description(`Start the Claude Code MCP server`).option('-d, --debug', 'Enable debug mode', () => tr
+ 3962  C:\Code_CLI\src\main.tsx                                      program.command('server').description('Start a Claude Code session server').option('--port <number>', 'HTTP port', '0').
+ 4046  C:\Code_CLI\src\main.tsx                                      program.command('ssh <host> [dir]').description('Run Claude Code on a remote host over SSH. Deploys the binary and ' + '
+ 4050  C:\Code_CLI\src\main.tsx                                      process.stderr.write('Usage: claude ssh <user@host | ssh-config-alias> [dir]\n\n' + "Runs Claude Code on a remote Linux 
+ 4059  C:\Code_CLI\src\main.tsx                                      program.command('open <cc-url>').description('Connect to a Claude Code server (internal — use cc:// URLs)').option('-p, 
+ 4148  C:\Code_CLI\src\main.tsx                                      const pluginCmd = program.command('plugin').alias('plugins').description('Manage Claude Code plugins').configureHelp(cre
+ 4171  C:\Code_CLI\src\main.tsx                                      const marketplaceCmd = pluginCmd.command('marketplace').description('Manage Claude Code marketplaces').configureHelp(cre
+ 4346  C:\Code_CLI\src\main.tsx                                      program.command('doctor').description('Check the health of your Claude Code auto-updater. Note: The workspace trust dial
+ 4395  C:\Code_CLI\src\main.tsx                                      program.command('install [target]').description('Install Claude Code native build. Use [target] to specify version (stab
+   75  C:\Code_CLI\src\setup.ts                                      'Error: Claude Code requires Node.js version 18 or higher.',
+  422  C:\Code_CLI\src\setup.ts                                      // Same for CCD (Claude Code in Desktop) — apps#29127 passes the flag

@@ -885,7 +885,7 @@ export const getMemoryFiles = memoize(
 
       // Try reading CLAUDE.md (Project) - only if projectSettings is enabled
       if (isSettingSourceEnabled('projectSettings') && !skipProject) {
-        const projectPath = join(dir, 'CLAUDE.md')
+        const projectPath = join(dir, 'CALEB.md')
         result.push(
           ...(await processMemoryFile(
             projectPath,
@@ -896,7 +896,7 @@ export const getMemoryFiles = memoize(
         )
 
         // Try reading .claude/CLAUDE.md (Project)
-        const dotClaudePath = join(dir, '.claude', 'CLAUDE.md')
+        const dotClaudePath = join(dir, '.caleb', 'CALEB.md')
         result.push(
           ...(await processMemoryFile(
             dotClaudePath,
@@ -941,7 +941,7 @@ export const getMemoryFiles = memoize(
       const additionalDirs = getAdditionalDirectoriesForClaudeMd()
       for (const dir of additionalDirs) {
         // Try reading CLAUDE.md from the additional directory
-        const projectPath = join(dir, 'CLAUDE.md')
+        const projectPath = join(dir, 'CALEB.md')
         result.push(
           ...(await processMemoryFile(
             projectPath,

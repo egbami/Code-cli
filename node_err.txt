@@ -1,0 +1,17 @@
+file:///C:/Code_CLI/dist/cli.js:495875
+  var EventEmitter5 = __require("events").EventEmitter;
+                      ^
+
+TypeError: __require is not a function
+    at file:///C:/Code_CLI/dist/cli.js:495875:23
+    at file:///C:/Code_CLI/dist/cli.js:58:47
+    at file:///C:/Code_CLI/dist/cli.js:497186:21
+    at file:///C:/Code_CLI/dist/cli.js:58:47
+    at file:///C:/Code_CLI/dist/cli.js:497205:19
+    at file:///C:/Code_CLI/dist/cli.js:58:47
+    at file:///C:/Code_CLI/dist/cli.js:497223:23
+    at file:///C:/Code_CLI/dist/cli.js:72:46
+    at file:///C:/Code_CLI/dist/cli.js:566391:3
+    at file:///C:/Code_CLI/dist/cli.js:72:46
+
+Node.js v24.11.1

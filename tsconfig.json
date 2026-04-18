@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM"],
+    "jsx": "react-jsx",
+    "jsxImportSource": "react",
+    "strict": true,
+    "esModuleInterop": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "src/*": ["./src/*"],
+      "@ant/*": ["./mocks/ant-mock.ts"],
+      "@anthropic-ai/bedrock-sdk": ["./mocks/ant-mock.ts"],
+      "@anthropic-ai/foundry-sdk": ["./mocks/ant-mock.ts"],
+      "@anthropic-ai/vertex-sdk": ["./mocks/ant-mock.ts"],
+      "@anthropic-ai/sandbox-runtime": ["./mocks/ant-mock.ts"],
+      "@anthropic-ai/mcpb": ["./mocks/ant-mock.ts"],
+      "react/compiler-runtime": ["./mocks/react-compiler-runtime.ts"]
+    },
+    "types": ["bun-types", "node"]
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
