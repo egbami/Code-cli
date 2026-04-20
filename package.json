@@ -43,7 +43,7 @@
     "chalk": "^5.4.1",
     "chokidar": "^5.0.0",
     "color-diff-napi": "^0.0.1",
-    "diff": "^7.0.0",
+    "diff": "^9.0.0",
     "env-paths": "^4.0.0",
     "execa": "^9.5.2",
     "fast-glob": "^3.3.3",
